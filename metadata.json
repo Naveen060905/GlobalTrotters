@@ -1,0 +1,8 @@
+{
+  "name": "GlobalTrotters",
+  "description": "A comprehensive travel planning application featuring multi-city itineraries, budget tracking, and AI-powered destination discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
